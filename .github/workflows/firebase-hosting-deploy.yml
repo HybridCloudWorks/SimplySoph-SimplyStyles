@@ -21,6 +21,9 @@ jobs:
         uses: subosito/flutter-action@v2
         with:
           channel: 'stable'
+          # Pinned: a new Flutter release adds analyzer notes, and 'flutter analyze' fails on them.
+          # 3.50 marks Material as moved to its own package; move all three jobs when the code does.
+          flutter-version: '3.47.9'
           cache: true
       
       - name: Install dependencies
@@ -47,6 +50,7 @@ jobs:
         uses: subosito/flutter-action@v2
         with:
           channel: 'stable'
+          flutter-version: '3.47.9'
           cache: true
       
       - name: Install dependencies
@@ -77,6 +81,7 @@ jobs:
         uses: subosito/flutter-action@v2
         with:
           channel: 'stable'
+          flutter-version: '3.47.9'
           cache: true
       
       - name: Install dependencies
