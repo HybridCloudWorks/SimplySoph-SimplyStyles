@@ -3,7 +3,7 @@
 > **AI-Powered Wardrobe Assistant for Gen-Z Fashion Creators**
 
 [![CI/CD](https://github.com/HybridCloudWorks/SimplySoph-SimplyStyles/actions/workflows/firebase-hosting-deploy.yml/badge.svg)](https://github.com/HybridCloudWorks/SimplySoph-SimplyStyles/actions/workflows/firebase-hosting-deploy.yml)
-[![Flutter](https://img.shields.io/badge/Flutter-3.0+-blue?logo=flutter)](https://flutter.dev)
+[![Flutter](https://img.shields.io/badge/Flutter-3.47.9-blue?logo=flutter)](https://flutter.dev)
 [![License](https://img.shields.io/badge/License-Proprietary-red)](LICENSE)
 
 ## 🎯 What is SimplyStyles?
@@ -32,18 +32,17 @@ SimplyStyles is a **Flutter-based fashion app** designed for content creators an
 | **Cloud Functions** | 9 serverless functions, including Gemini and Vision AI |
 
 ### 🚧 In Development
-| Feature | Status | Issue |
-|---------|--------|-------|
-| Social Sharing | Not started | [#7](../../issues/7) |
-| Profile/Settings | Not started | [#12](../../issues/12) |
-| Dark Mode | Planned | [#17](../../issues/17) |
-| Real Product Recommendations | Needs API keys | [#3](../../issues/3), [#5](../../issues/5) |
+| Feature | Status |
+|---------|--------|
+| Real product recommendations | Needs an API key ([#3](../../issues/3)); the shop shows placeholder products until then |
+| Sharing, profile and settings, dark mode | Not started |
+
+Ideas and small fixes are kept in one list, the [product backlog](../../issues/49).
 
 ### 🐛 Known Issues
-See our [Issues page](../../issues) for the full list. Key issues:
-- **AI Integrations**: Shein/Zappos APIs need configuration ([#3](../../issues/3))
-- **Mock Data**: Shop recommendations show placeholders ([#5](../../issues/5))
-- **Navigation**: 5-tab structure needs redesign ([#9](../../issues/9))
+- **Shop**: products are placeholders, because the Shein and Zappos keys are not set ([#3](../../issues/3)).
+- **Cloud Functions**: nobody has confirmed which ones are deployed ([#4](../../issues/4)).
+- **Docs**: some pages still name the SimplySoph website and an old AI model ([#44](../../issues/44)).
 
 ---
 
@@ -51,7 +50,7 @@ See our [Issues page](../../issues) for the full list. Key issues:
 
 | Layer | Technology |
 |-------|------------|
-| **Frontend** | Flutter 3.0+, Material 3 |
+| **Frontend** | Flutter 3.47.9 in CI, Material 3 |
 | **State Management** | Provider |
 | **Backend** | Firebase (Auth, Firestore, Storage, Functions) |
 | **AI/ML** | Google Gemini 3.8 Flash (Vertex AI), Google Cloud Vision |
@@ -63,7 +62,7 @@ See our [Issues page](../../issues) for the full list. Key issues:
 ## 🚀 Quick Start
 
 ### Prerequisites
-- Flutter SDK 3.0+
+- Flutter SDK 3.47.9 (the version CI uses)
 - Firebase CLI
 - Node.js 22 (for Cloud Functions)
 
@@ -153,8 +152,7 @@ Test files:
 ## 🤝 Contributing
 
 1. Check [open issues](../../issues) for available tasks
-2. Issues labeled `good first issue` are beginner-friendly
-3. Priority is in the issue title: `[Critical]`, `[High]`, `[Medium]` or `[Low]`
+2. Pick a line from the [product backlog](../../issues/49) for features and small fixes
 
 ### Labels
 | Label | Meaning |
